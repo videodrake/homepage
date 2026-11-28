@@ -12,7 +12,7 @@ Separate existing payment/policy configuration gaps remain open below. No change
 
 ## Published asset sources
 
-The replacement product images are existing, unedited 3D-render JPG exports from `D:\온로드\제품이미지_결과물\2026-10-09_전체3D렌더_v2\jpg`. They supersede the previous store images.
+The replacement product images are existing, unedited 3D-render JPG exports from `D:\온로드\03_브랜드·디자인\제품이미지_결과물\2026-10-09_전체3D렌더_v2\jpg`. They supersede the previous store images.
 
 | Store asset | Source file | Placement |
 | --- | --- | --- |
@@ -35,7 +35,7 @@ The user explicitly confirmed the navy/orange detail beginning “과학으로 �
 
 ## Rollback
 
-The pre-renewal repository archive and product record snapshot are retained in `D:\온로드\쇼핑몰_리디자인_2026-10-11\full-renewal`. The deployment workflow also saves the complete readable `/base/` state and validates all 21 required rollback paths before uploading. See `redesign-deployment.md` for restoration steps. Old image assets remain available.
+The pre-renewal repository archive and product record snapshot are retained in `D:\온로드\04_판매·마케팅/30_공식몰/쇼핑몰_리디자인_2026-10-11\full-renewal`. The deployment workflow also saves the complete readable `/base/` state and validates all 21 required rollback paths before uploading. See `redesign-deployment.md` for restoration steps. Old image assets remain available.
 
 The downloaded remote backup is `cafe24-base-before-38122029842-1.zip` (57,731,129 bytes). Its SHA-256 matches the Actions artifact digest: `804CB6F8EBF7B1F49992230DD912E4E2C37DE727EB327D2929D338B5146DE68A`. All 668 ZIP entries passed CRC verification, and all 21 required rollback files matched their manifest hashes. `SYMLINKS.json` records 50 omitted platform links without following their targets. The verification record is `full-renewal/backup-verification.json`.
 
@@ -53,7 +53,7 @@ Before deployment, all changed HTML templates were checked against the baseline 
 - The new product images, detail artwork, title, and description are visible in the live storefront.
 - Selecting the second gallery thumbnail switches the main image to its native Cafe24 `extra/big/20261011/cc31e251ff7559d654bd231b81f85886.jpg` asset.
 
-Evidence is retained in `D:\온로드\쇼핑몰_리디자인_2026-10-11\full-renewal`: `live-home-desktop.png`, `live-home-tablet.png`, `live-home-mobile.png`, `live-product-desktop.png`, `live-product-mobile.png`, `live-new-detail.png`, `live-cart-mobile.png`, `live-checkout-mobile.png`, and `live-login-desktop.png`.
+Evidence is retained in `D:\온로드\04_판매·마케팅/30_공식몰/쇼핑몰_리디자인_2026-10-11\full-renewal`: `live-home-desktop.png`, `live-home-tablet.png`, `live-home-mobile.png`, `live-product-desktop.png`, `live-product-mobile.png`, `live-new-detail.png`, `live-cart-mobile.png`, `live-checkout-mobile.png`, and `live-login-desktop.png`.
 
 Authenticated member order/history views have not been inspected, and actual payment completion has not been tested. These are explicit limits of the verification above.
 

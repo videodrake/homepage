@@ -6,7 +6,7 @@ This document supersedes the old whole-directory mirror and deletion instruction
 
 ## Backups and deployment boundaries
 
-- A local pre-edit repository archive is kept outside the repository in `D:\온로드\쇼핑몰_리디자인_2026-10-11`.
+- A local pre-edit repository archive is kept outside the repository in `D:\온로드\04_판매·마케팅/30_공식몰/쇼핑몰_리디자인_2026-10-11`.
 - Before each deployment, the workflow downloads the current remote `/base/` design. Five known unreadable Cafe24 managed files are excluded explicitly; none is in the upload scope.
 - Any other download failure stops the job. All 21 existing templates, styles, and scripts that will be overwritten must have nonempty rollback copies, including the six member/account templates, store guide, and journal page added for the full-store renewal.
 - A deployment target or any parent directory that is a symbolic link fails validation. Other downloaded platform symbolic links are recorded as relative paths and original targets in `SYMLINKS.json`, then only those local links are removed. The scan does not follow links; this prevents the artifact uploader from traversing outside the backup into the runner filesystem. Remote links and files are unchanged.

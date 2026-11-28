@@ -23,7 +23,7 @@ All files live in `cafe24/SkinImg/img/onroad-2026/`; the 10/12 files stay in pla
 
 Full library (22 scenes in five looks, 25 images: 16-bit PNG renders, graded JPEGs, cut-outs, editable `.blend` scenes, scripts, gallery):
 
-`D:\온로드\제품이미지_결과물\2026-10-13_렌더라이브러리`
+`D:\온로드\03_브랜드·디자인\제품이미지_결과물\2026-10-13_렌더라이브러리`
 
 ## Validation
 
