@@ -68,6 +68,8 @@ jobs:
           new_pages = [
               'shopinfo/links.html',
               'shopinfo/product.html',
+              'shopinfo/diagnosis.html',
+              'llms.txt',
           ]
           # This image directory is new in this redesign.
           added = []
