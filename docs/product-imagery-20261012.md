@@ -17,7 +17,7 @@ Blender 4.2.20 / Cycles, 256 samples with adaptive sampling and denoising. Persp
 
 Full editable `.blend` scenes with packed print textures, source scripts, original PNGs, delivery JPEGs, scene audits and a contact sheet are saved locally at:
 
-`D:\온로드\제품이미지_결과물\2026-10-12_웹사이트_에디토리얼렌더`
+`D:\온로드\03_브랜드·디자인\제품이미지_결과물\2026-10-12_웹사이트_에디토리얼렌더`
 
 The original carton master is unchanged. Its copied source is checked against the master by SHA256 before packaging. `asset-manifest.json` in that folder records all image sizes and delivery hashes. `backup-before/` retains the previous homepage HTML and its four images; the old versioned website assets also remain in Git and on the server.
 
